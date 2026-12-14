@@ -1,0 +1,13 @@
+a=input("enter number")
+b=input("enter number b")
+a=int(a)
+b=int(b)
+addtion=(a+b)
+subtraction=(a-b)
+multipliction=(a*b)
+division=(a/b)
+print("ADDITION",addtion)
+print("MULTIPLICTION",multipliction)
+print("DIVISION",division)
+print("SUBSTRACTION",subtraction)
+
